@@ -7,14 +7,6 @@
 
 `npm {{[ddp|dedupe]}}`
 
-- Follow `package-lock.json` or `npm-shrinkwrap.json` during deduplication:
-
-`npm {{[ddp|dedupe]}} --lock`
-
-- Run deduplication in strict mode:
-
-`npm {{[ddp|dedupe]}} --strict`
-
 - Skip optional/peer dependencies during deduplication:
 
 `npm {{[ddp|dedupe]}} --omit {{optional|peer}}`
@@ -22,7 +14,3 @@
 - Enable detailed logging for troubleshooting:
 
 `npm {{[ddp|dedupe]}} --loglevel verbose`
-
-- Limit deduplication to a specific package:
-
-`npm {{[ddp|dedupe]}} {{package_name}}`
