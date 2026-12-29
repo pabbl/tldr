@@ -25,7 +25,7 @@
 
 - Maak een image zonder de container te pauzeren tijdens het vastleggen:
 
-`docker {{[commit|container commit]}} {{[-p|--pause]}} false {{container}} {{image}}:{{tag}}`
+`docker {{[commit|container commit]}} --no-pause {{container}} {{image}}:{{tag}}`
 
 - Toon de help:
 

@@ -25,7 +25,7 @@
 
 - Buat suatu citra tanpa menjedakan kontainer saat proses komit berlangsung:
 
-`docker {{[commit|container commit]}} {{[-p|--pause]}} false {{kontainer}} {{citra}}:{{tag}}`
+`docker {{[commit|container commit]}} --no-pause {{kontainer}} {{citra}}:{{tag}}`
 
 - Tampilkan bantuan:
 

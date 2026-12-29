@@ -25,7 +25,7 @@
 
 - 커밋 중 컨테이너를 중지하지 않고 이미지 생성:
 
-`docker {{[commit|container commit]}} {{[-p|--pause]}} false {{컨테이너}} {{이미지}}:{{태그}}`
+`docker {{[commit|container commit]}} --no-pause {{컨테이너}} {{이미지}}:{{태그}}`
 
 - 도움말 표시:
 

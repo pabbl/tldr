@@ -25,7 +25,7 @@
 
 - Crée une image sans mettre en pause le conteneur pendant la création :
 
-`docker {{[commit|container commit]}} {{[-p|--pause]}} false {{conteneur}} {{image}}:{{etiquette}}`
+`docker {{[commit|container commit]}} --no-pause {{conteneur}} {{image}}:{{etiquette}}`
 
 - Affiche l'aide :
 

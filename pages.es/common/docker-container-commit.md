@@ -25,7 +25,7 @@
 
 - Crea una imagen sin pausar el contenedor durante la confirmación:
 
-`docker {{[commit|container commit]}} {{[-p|--pause]}} false {{contenedor}} {{imagen}}:{{etiqueta}}`
+`docker {{[commit|container commit]}} --no-pause {{contenedor}} {{imagen}}:{{etiqueta}}`
 
 - Muestra la ayuda:
 

@@ -25,7 +25,7 @@
 
 - কমিট করার সময় কন্টেইনার pause না করে একটি ইমেজ তৈরি করুন:
 
-`docker {{[commit|container commit]}} {{[-p|--pause]}} false {{container}} {{image}}:{{tag}}`
+`docker {{[commit|container commit]}} --no-pause {{container}} {{image}}:{{tag}}`
 
 - সাহায্য প্রদর্শন:
 
