@@ -14,7 +14,7 @@
 
 - CPU 사용량을 백분율 대신 시간으로 표시:
 
-`systemd-cgtop --cpu=percentage`
+`systemd-cgtop --cpu=time`
 
 - 업데이트 간격을 초(또는 이러한 시간 단위 중 하나: `ms`, `us`, `min`)로 변경:
 

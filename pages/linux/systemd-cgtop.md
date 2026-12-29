@@ -14,7 +14,7 @@
 
 - Show the CPU usage by time instead of percentage:
 
-`systemd-cgtop --cpu=percentage`
+`systemd-cgtop --cpu=time`
 
 - Change the update interval in seconds (or one of these time units: `ms`, `us`, `min`):
 
